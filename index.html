@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Al Maawali</title>
+<meta name="description" content="Who is Ahmed? Operator, builder and hospitality person from Oman.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sand: #f6f1e9;
+    --paper: #fffdf9;
+    --ink: #2b2420;
+    --muted: #7a6d63;
+    --line: #e6ddd0;
+    --accent: #b5562d;
+    --accent-soft: #f3e2d6;
+    --serif: "Fraunces", Georgia, serif;
+    --sans: "Inter", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --sand: #1c1815;
+      --paper: #24201c;
+      --ink: #f1e9df;
+      --muted: #b0a396;
+      --line: #3a332d;
+      --accent: #e08257;
+      --accent-soft: #3b2a21;
+    }
+  }
+  html[dir="rtl"] { --serif: "Tajawal", sans-serif; --sans: "Tajawal", sans-serif; }
+
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--sand); color: var(--ink); font-family: var(--sans); line-height: 1.7; font-size: 17px; }
+  html[dir="rtl"] body { font-size: 18px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  a { color: var(--accent); }
+
+  header.top { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+  .mark { font-family: var(--serif); font-weight: 600; letter-spacing: .02em; }
+  .lang { background: none; border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: 6px 14px; font: inherit; font-size: 14px; cursor: pointer; }
+  .lang:hover { border-color: var(--accent); }
+
+  .hero { display: grid; grid-template-columns: 180px 1fr; gap: 36px; align-items: center; padding: 48px 0 56px; }
+  .hero img { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 6px solid var(--paper); box-shadow: 0 10px 30px rgba(0,0,0,.12); }
+  .kicker { color: var(--accent); font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 6px; }
+  html[dir="rtl"] .kicker { letter-spacing: 0; }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 6vw, 50px); line-height: 1.1; margin: 0 0 14px; }
+  .lead { font-size: 20px; color: var(--muted); margin: 0; }
+
+  section { padding: 40px 0; border-top: 1px solid var(--line); }
+  h2 { font-family: var(--serif); font-weight: 600; font-size: 26px; margin: 0 0 18px; }
+  p { margin: 0 0 14px; }
+
+  .places { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .place { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .place .ph { height: 120px; border-radius: 10px; background: var(--accent-soft); display: grid; place-items: center; color: var(--muted); font-size: 13px; margin-bottom: 12px; }
+  .place.wide { grid-column: 1 / -1; }
+  .tag { font-size: 12px; font-weight: 600; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 2px 8px; vertical-align: middle; margin-inline-start: 6px; }
+  .place h3 { margin: 0 0 4px; font-size: 17px; }
+  .place p { margin: 0; color: var(--muted); font-size: 15px; }
+  .place a { white-space: nowrap; text-decoration: none; }
+  .place a:hover { text-decoration: underline; }
+
+  .values { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+  .values li { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+  .values b { display: block; margin-bottom: 2px; }
+  .values span { color: var(--muted); font-size: 15px; }
+
+
+  .todo { background: var(--accent-soft); border: 1px dashed var(--accent); border-radius: 10px; padding: 12px 14px; color: var(--ink); font-size: 15px; }
+  .todo::before { content: "✎ "; color: var(--accent); }
+
+  footer { padding: 40px 0 60px; border-top: 1px solid var(--line); text-align: center; }
+  footer .links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 8px; }
+  footer small { display: block; color: var(--muted); margin-top: 24px; }
+
+  html[lang="en"] [data-ar] { display: none !important; }
+  html[lang="ar"] [data-en] { display: none !important; }
+
+  @media (max-width: 600px) {
+    .hero { grid-template-columns: 1fr; text-align: center; gap: 20px; padding-top: 24px; }
+    .hero img { margin: 0 auto; width: 150px; height: 150px; }
+    .places { grid-template-columns: 1fr; } .place.wide { grid-column: auto; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="mark">maawali.com</div>
+    <button class="lang" id="lang" type="button">العربية</button>
+  </header>
+
+  <!-- 1. Opening -->
+  <div class="hero">
+    <img src="images/ahmed.jpg" alt="Ahmed Al Maawali">
+    <div>
+      <p class="kicker"><span data-en>Who is Ahmed?</span><span data-ar>من هو أحمد؟</span></p>
+      <h1><span data-en>Ahmed Al Maawali</span><span data-ar>أحمد المعولي</span></h1>
+      <p class="lead">
+        <span data-en>I run places people love to come back to, and I build the tools that keep them running.</span>
+        <span data-ar>أدير أماكن يحب الناس العودة إليها، وأبني بنفسي الأدوات التي تجعلها تعمل بسلاسة.</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- 2. Story -->
+  <section>
+    <h2><span data-en>My story</span><span data-ar>قصتي</span></h2>
+    <p data-en>I grew up in Muscat. I studied Computer Engineering, but before that I was already in business, helping run a shop selling phones, computers and accessories, and fixing them too.</p>
+    <p data-ar>نشأت في مسقط. درست هندسة الحاسوب، لكنني كنت قبل ذلك في عالم التجارة، أشارك في إدارة محل لبيع الهواتف والحواسيب وملحقاتها وصيانتها.</p>
+    <p data-en>In 2020, while still at university, I joined Flame Cafe as a part-time employee. I liked the pace, the people and the craft of looking after guests. I grew with the company step by step, and every brand we have launched since then, I have been part of from day one. Today I lead the group as General Manager.</p>
+    <p data-ar>في عام ٢٠٢٠، وأنا ما زلت طالبًا، انضممت إلى فليم كافيه موظفًا بدوام جزئي. أحببت الإيقاع والناس وفن الاهتمام بالضيف. كبرت مع الشركة خطوة بخطوة، وكنت جزءًا من كل علامة أطلقناها منذ ذلك الحين من يومها الأول. واليوم أقود المجموعة مديرًا عامًا.</p>
+  </section>
+
+  <!-- 3. What I do now -->
+  <section>
+    <h2><span data-en>What I do now</span><span data-ar>ماذا أفعل اليوم</span></h2>
+    <p data-en>I lead a team of around 70 people across four food &amp; beverage brands in Muscat, plus a pizza pop-up. Together, close to 50,000 people follow them on Instagram.</p>
+    <p data-ar>أقود فريقًا من نحو ٧٠ شخصًا في أربع علامات للأغذية والمشروبات في مسقط، إضافة إلى مطعم بيتزا مؤقت. ويتابعها معًا قرابة ٥٠ ألف شخص على إنستغرام.</p>
+    <div class="places">
+      <div class="place"><div class="ph">photo</div><h3>ARAM</h3><p data-en>International restaurant with specialty coffee. Opened 2022, and I've been part of it from day one. · <a href="https://www.instagram.com/aram.mct/" target="_blank" rel="noopener">@aram.mct</a></p><p data-ar>مطعم عالمي مع قهوة مختصة. افتُتح عام ٢٠٢٢، وكنت جزءًا منه منذ يومه الأول. · <a href="https://www.instagram.com/aram.mct/" target="_blank" rel="noopener">@aram.mct</a></p></div>
+      <div class="place"><div class="ph">photo</div><h3>Flame Cafe</h3><p data-en>Opened in 2019; I joined in 2020 and it's where my journey started. Nominated for the Oman Design Award 2027. · <a href="https://www.instagram.com/flamecafe.om/" target="_blank" rel="noopener">@flamecafe.om</a></p><p data-ar>افتُتح عام ٢٠١٩، وانضممت إليه في ٢٠٢٠، ومنه بدأت رحلتي. مرشّح لجائزة تصميم عُمان ٢٠٢٧. · <a href="https://www.instagram.com/flamecafe.om/" target="_blank" rel="noopener">@flamecafe.om</a></p></div>
+      <div class="place"><div class="ph">photo</div><h3>WD Cafe</h3><p data-en>Burgers and specialty coffee under one roof. Part of it from day one · <a href="https://www.instagram.com/wd.cafe/" target="_blank" rel="noopener">@wd.cafe</a></p><p data-ar>برجر وقهوة مختصة تحت سقف واحد. كنت جزءًا منه منذ يومه الأول · <a href="https://www.instagram.com/wd.cafe/" target="_blank" rel="noopener">@wd.cafe</a></p></div>
+      <div class="place"><div class="ph">photo</div><h3>BR Bakery</h3><p data-en>Our bakery, supplying other businesses. Part of it from day one. · <a href="https://www.instagram.com/brbakery.mct/" target="_blank" rel="noopener">@brbakery.mct</a></p><p data-ar>مخبزنا الذي يورّد للشركات. كنت جزءًا منه منذ يومه الأول. · <a href="https://www.instagram.com/brbakery.mct/" target="_blank" rel="noopener">@brbakery.mct</a></p></div>
+      <div class="place wide"><div class="ph">photo</div><h3>Pizzateca <span class="tag" data-en>pop-up</span><span class="tag" data-ar>مؤقت</span></h3><p data-en>A pizza pop-up in Muscat by ARAM TRD. Part of it from day one. · <a href="https://www.instagram.com/pizzateca.mct/" target="_blank" rel="noopener">@pizzateca.mct</a></p><p data-ar>مطعم بيتزا مؤقت في مسقط من ARAM TRD. كنت جزءًا منه منذ يومه الأول. · <a href="https://www.instagram.com/pizzateca.mct/" target="_blank" rel="noopener">@pizzateca.mct</a></p></div>
+    </div>
+  </section>
+
+  <!-- 4. What I care about -->
+  <section>
+    <h2><span data-en>What I care about</span><span data-ar>ما يهمني</span></h2>
+    <ul class="values">
+      <li><b data-en>Hospitality that feels personal</b><b data-ar>ضيافة تشعر بها شخصيًا</b>
+        <span data-en>A guest should leave feeling they were looked after, not just served.</span>
+        <span data-ar>يجب أن يغادر الضيف وهو يشعر أنه كان محل اهتمام، لا مجرد زبون.</span></li>
+      <li><b data-en>Fix it yourself</b><b data-ar>أصلحها بنفسك</b>
+        <span data-en>When something slows the team down, I design and code the fix myself: our HR system, reporting, automation and websites.</span>
+        <span data-ar>عندما يعيق شيءٌ الفريق، أصمم الحل وأبرمجه بنفسي: نظام الموارد البشرية، والتقارير، والأتمتة، والمواقع.</span></li>
+      <li><b data-en>Growing people</b><b data-ar>تطوير الناس</b>
+        <span data-en>I started as a part-timer. I want everyone on the team to see that path is real.</span>
+        <span data-ar>بدأت موظفًا بدوام جزئي، وأريد أن يرى كل فرد في الفريق أن هذا الطريق ممكن.</span></li>
+      <li><b data-en>Design matters</b><b data-ar>التصميم مهم</b>
+        <span data-en>How a place looks and feels is part of the experience, not decoration.</span>
+        <span data-ar>شكل المكان وإحساسه جزء من التجربة، وليس مجرد ديكور.</span></li>
+    </ul>
+  </section>
+
+  <!-- 5. Beyond work -->
+  <section>
+    <h2><span data-en>Beyond work</span><span data-ar>بعيدًا عن العمل</span></h2>
+    <p data-en>Outside work you'll find me training: in the gym, in the boxing ring, or out running. Sport keeps me sharp, and it teaches the same things a busy service does: discipline, stamina and staying calm under pressure.</p>
+    <p data-ar>خارج العمل ستجدني أتمرّن: في النادي الرياضي، أو في حلبة الملاكمة، أو أركض. الرياضة تبقيني في أفضل حالاتي، وتعلّمني ما تعلّمه ليالي العمل المزدحمة: الانضباط، والتحمّل، والهدوء تحت الضغط.</p>
+  </section>
+
+  <footer>
+    <div data-en>Say hello</div><div data-ar>تواصل معي</div>
+    <div class="links">
+      <a href="mailto:ahmed@maawali.com">ahmed@maawali.com</a>
+      <a href="#" data-en>LinkedIn</a><a href="#" data-ar>لينكدإن</a>
+    </div>
+    <small>© 2026 Ahmed Al Maawali</small>
+  </footer>
+
+</div>
+<script>
+  const btn = document.getElementById('lang');
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+    btn.textContent = l === 'ar' ? 'English' : 'العربية';
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  btn.addEventListener('click', () => setLang(document.documentElement.lang === 'ar' ? 'en' : 'ar'));
+  let saved = null; try { saved = localStorage.getItem('lang'); } catch (e) {}
+  if (saved) setLang(saved);
+</script>
+</body>
+</html>
