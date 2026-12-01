@@ -71,6 +71,11 @@
   .place a:hover { text-decoration: underline; }
 
   .values { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+  .build { list-style: none; padding: 0; margin: 0 0 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .build li { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+  .build b { display: block; margin-bottom: 2px; }
+  .build span { color: var(--muted); font-size: 15px; }
+  .stack { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; color: var(--accent); direction: ltr; text-align: start; }
   .values li { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
   .values b { display: block; margin-bottom: 2px; }
   .values span { color: var(--muted); font-size: 15px; }
@@ -89,7 +94,7 @@
   @media (max-width: 600px) {
     .hero { grid-template-columns: 1fr; gap: 0; padding-top: 24px; }
     .hero img { grid-row: 1; width: 96px; height: 96px; border-radius: 18px; margin-bottom: 20px; }
-    .places { grid-template-columns: 1fr; } .place.wide { grid-column: auto; display: block; } .place.wide .ph { height: 220px; margin-bottom: 12px; }
+    .places, .build { grid-template-columns: 1fr; } .place.wide { grid-column: auto; display: block; } .place.wide .ph { height: 220px; margin-bottom: 12px; }
   }
 </style>
 </head>
@@ -105,7 +110,7 @@
   <div class="hero">
     <div>
       <h1><span data-en>Ahmed<br>Al Maawali<em>.</em></span><span data-ar>أحمد<br>المعولي<em>.</em></span></h1>
-      <p class="tagline"><span data-en>Operator. Builder. Muscat.</span><span data-ar>أُدير. أبني. من مسقط.</span></p>
+      <p class="tagline"><span data-en>Operator. Developer. Muscat.</span><span data-ar>أُدير. أبرمج. من مسقط.</span></p>
       <p class="lead">
         <span data-en>I run places people love to come back to, and I build the tools that keep them running.</span>
         <span data-ar>أدير أماكن يحب الناس العودة إليها، وأبني بنفسي الأدوات التي تجعلها تعمل بسلاسة.</span>
@@ -137,6 +142,20 @@
     </div>
   </section>
 
+  <!-- 3b. What I build -->
+  <section>
+    <h2><span data-en>What I build</span><span data-ar>ما أبنيه</span></h2>
+    <p data-en>I'm also a developer. Instead of hiring outside programmers, I design and code the systems our team uses every day:</p>
+    <p data-ar>أنا مطوّر أيضًا. بدل الاستعانة بمبرمجين من الخارج، أصمّم وأبرمج بنفسي الأنظمة التي يستخدمها فريقنا كل يوم:</p>
+    <ul class="build">
+      <li><b data-en>HR system</b><b data-ar>نظام الموارد البشرية</b><span data-en>Staff records, leave requests and approvals for around 70 people.</span><span data-ar>سجلات الموظفين وطلبات الإجازة والموافقات لنحو ٧٠ شخصًا.</span></li>
+      <li><b data-en>Reporting &amp; follow-up</b><b data-ar>التقارير والمتابعة</b><span data-en>Daily branch reports and management follow-up in one place.</span><span data-ar>تقارير الفروع اليومية ومتابعة الإدارة في مكان واحد.</span></li>
+      <li><b data-en>Automation &amp; AI</b><b data-ar>الأتمتة والذكاء الاصطناعي</b><span data-en>Recurring work handled by code and AI tools, not paperwork.</span><span data-ar>أعمال متكررة تنجزها الشيفرة وأدوات الذكاء الاصطناعي بدل الأوراق.</span></li>
+      <li><b data-en>Websites</b><b data-ar>المواقع</b><span data-en>Our brand websites, and this one.</span><span data-ar>مواقع علاماتنا التجارية، وهذا الموقع أيضًا.</span></li>
+    </ul>
+    <p class="stack">HTML · CSS · React · JavaScript · Python · PHP · SQL</p>
+  </section>
+
   <!-- 4. What I care about -->
   <section>
     <h2><span data-en>What I care about</span><span data-ar>ما يهمني</span></h2>
@@ -145,8 +164,8 @@
         <span data-en>A guest should leave feeling they were looked after, not just served.</span>
         <span data-ar>يجب أن يغادر الضيف وهو يشعر أنه كان محل اهتمام، لا مجرد زبون.</span></li>
       <li><b data-en>Fix it yourself</b><b data-ar>أصلحها بنفسك</b>
-        <span data-en>When something slows the team down, I design and code the fix myself: our HR system, reporting, automation and websites.</span>
-        <span data-ar>عندما يعيق شيءٌ الفريق، أصمم الحل وأبرمجه بنفسي: نظام الموارد البشرية، والتقارير، والأتمتة، والمواقع.</span></li>
+        <span data-en>When something slows the team down, I don't wait for someone else to solve it. I find the cause and fix it.</span>
+        <span data-ar>عندما يعيق شيءٌ الفريق، لا أنتظر أن يحلّه غيري. أبحث عن السبب وأصلحه.</span></li>
       <li><b data-en>Growing people</b><b data-ar>تطوير الناس</b>
         <span data-en>I started as a part-timer. I want everyone on the team to see that path is real.</span>
         <span data-ar>بدأت موظفًا بدوام جزئي، وأريد أن يرى كل فرد في الفريق أن هذا الطريق ممكن.</span></li>
